@@ -12,6 +12,7 @@ in
   nixpkgs.hostPlatform = "aarch64-linux";
   networking.hostName = "kalessin";
   networking.hostId = "534b538e";
+  deployment.tags = [ "oracle" ];
 
   fountain.users.qenya.enable = true;
   fountain.users.randomcat.enable = true;

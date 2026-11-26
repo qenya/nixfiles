@@ -11,6 +11,7 @@
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   networking.hostName = "yevaud";
   networking.hostId = "09673d65";
+  deployment.tags = [ "oracle" ];
 
   fountain.users.qenya.enable = true;
   fountain.admins = [ "qenya" ];

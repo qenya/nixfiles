@@ -9,6 +9,7 @@
   nixpkgs.hostPlatform = "x86_64-linux";
   networking.hostName = "orm";
   networking.hostId = "00000000";
+  deployment.tags = [ "oracle" ];
 
   fountain.users.qenya.enable = true;
   fountain.admins = [ "qenya" ];
