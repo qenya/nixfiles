@@ -23,7 +23,7 @@
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKuFicd2cbexm3+Zd8lddQRnpk+p5TO5RroCZkS/1Wui qenya@aithusa"
     ];
     randomcat = [
-      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDHagOaeTR+/7FL9sErciMw30cmV/VW8HU7J3ZFU5nj9 janet@randomcat.org"
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMVqpNjAyETKAJA2c+x2CGSivcEzO2hMd4EIVp9s0oh2 janet@unspecified.systems"
     ];
     trungle = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAA57legzdIcYTVVri4Wc0CvgWefbRhmUqhu0F/5f8FB reuben@glenda-artix"
