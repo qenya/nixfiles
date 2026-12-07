@@ -32,7 +32,6 @@
       url = "github:zhaofengli/colmena";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.stable.follows = "";
-      inputs.nix-github-actions.follows = "";
     };
 
     randomcat = {
